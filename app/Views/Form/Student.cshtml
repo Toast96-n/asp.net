@@ -1,0 +1,18 @@
+@model Student
+@{
+    ViewData["Title"]= "Student Form";
+    
+}
+
+ <form asp-controller="Form" asp-action="index" method="post">
+    <label>Name</label>
+    <input asp-for="Name">
+    <label>Age</label>
+    <input asp-for="Age">
+    <label>Enrollment</label>
+    <input asp-for="Enrollment">
+    <label>City</label>
+    <input asp-for="City">	
+	<button type="submit">Submit</button>
+ </form>   
+
